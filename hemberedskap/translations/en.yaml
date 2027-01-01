@@ -1,0 +1,63 @@
+configuration:
+  origin:
+    name: "Phone address"
+    description: "The full address, such as https://beredskap.example.org. Do not change it once phones are connected."
+  ssl:
+    name: "HTTPS in the app"
+    description: "On: the app uses the certificate below. Off: another Home Assistant app, such as Nginx Proxy Manager, handles HTTPS."
+  certfile:
+    name: "Certificate"
+    description: "The file's name in the ssl folder."
+  keyfile:
+    name: "Certificate key"
+    description: "The file's name in the ssl folder."
+  grocy_url:
+    name: "Grocy address"
+    description: "Without /api, such as http://192.168.1.10:9192."
+  grocy_key:
+    name: "Grocy API key"
+    description: "Created in Grocy under Manage API keys."
+  grocy_write:
+    name: "Change Grocy from the phone"
+    description: "On: phones can complete tasks and report faults in Grocy."
+  grocy_products:
+    name: "Stock from Grocy"
+    description: "Link a resource to the product's number in Grocy. The factor converts Grocy's unit to the app's, such as 20 for 20-litre cans."
+  sensors:
+    name: "Sensors"
+    description: "Sensors to show. Set min, max or an expected value to get a warning."
+  sensor_max_age:
+    name: "Maximum sensor age"
+    description: "Minutes before a reading counts as old."
+  documents_url:
+    name: "Documents address"
+    description: "The WebDAV address in Nextcloud."
+  documents_user:
+    name: "Documents user"
+    description: "Preferably a separate account with read access."
+  documents_password:
+    name: "Documents password"
+    description: "Use an app password."
+  documents:
+    name: "Documents"
+    description: "Name to show (.pdf or .txt) and path in Nextcloud."
+  kiwix_url:
+    name: "Kiwix address"
+    description: "Link to a local encyclopedia."
+  mcp_token:
+    name: "AI: read key"
+    description: "At least 24 characters. Leave empty if no AI should read."
+  mcp_propose_token:
+    name: "AI: proposal key"
+    description: "At least 24 characters. The AI can make proposals that the family approves."
+  mcp_issuer:
+    name: "AI: sign-in service"
+    description: "The issuer's address, if the AI signs in with OAuth."
+  mcp_jwks:
+    name: "AI: sign-in service keys"
+    description: "The address of the service's JWKS."
+  mcp_subjects:
+    name: "AI: allowed accounts"
+    description: "The accounts' ids (sub) in the sign-in service."
+network:
+  8787/tcp: Phone address

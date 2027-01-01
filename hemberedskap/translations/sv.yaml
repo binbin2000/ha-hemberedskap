@@ -1,0 +1,63 @@
+configuration:
+  origin:
+    name: "Mobilernas adress"
+    description: "Hela adressen, till exempel https://beredskap.exempel.se. Ändra den inte efter att mobiler har anslutits."
+  ssl:
+    name: "HTTPS i appen"
+    description: "På: appen använder certifikatet nedan. Av: en annan app i Home Assistant, till exempel Nginx Proxy Manager, sköter HTTPS."
+  certfile:
+    name: "Certifikat"
+    description: "Filens namn i mappen ssl."
+  keyfile:
+    name: "Certifikatets nyckel"
+    description: "Filens namn i mappen ssl."
+  grocy_url:
+    name: "Grocys adress"
+    description: "Utan /api, till exempel http://192.168.1.10:9192."
+  grocy_key:
+    name: "Grocys API-nyckel"
+    description: "Skapas i Grocy under Hantera API-nycklar."
+  grocy_write:
+    name: "Ändra i Grocy från mobilen"
+    description: "På: mobilen kan bocka av uppgifter och rapportera fel i Grocy."
+  grocy_products:
+    name: "Förråd från Grocy"
+    description: "Koppla en resurs till produktens nummer i Grocy. Faktorn räknar om Grocys enhet till appens, till exempel 20 för dunkar på 20 liter."
+  sensors:
+    name: "Sensorer"
+    description: "Sensorer att visa. Ange min, max eller förväntat värde för att få en varning."
+  sensor_max_age:
+    name: "Sensorns högsta ålder"
+    description: "Antal minuter innan ett värde räknas som gammalt."
+  documents_url:
+    name: "Dokumentens adress"
+    description: "WebDAV-adressen i Nextcloud."
+  documents_user:
+    name: "Dokumentens användare"
+    description: "Använd helst ett eget konto med läsrätt."
+  documents_password:
+    name: "Dokumentens lösenord"
+    description: "Använd ett applösenord."
+  documents:
+    name: "Dokument"
+    description: "Namn att visa (.pdf eller .txt) och sökväg i Nextcloud."
+  kiwix_url:
+    name: "Kiwix adress"
+    description: "Länk till ett lokalt uppslagsverk."
+  mcp_token:
+    name: "AI: läsnyckel"
+    description: "Minst 24 tecken. Lämna tomt om ingen AI ska läsa."
+  mcp_propose_token:
+    name: "AI: förslagsnyckel"
+    description: "Minst 24 tecken. AI:n kan lämna förslag som familjen godkänner."
+  mcp_issuer:
+    name: "AI: inloggningstjänst"
+    description: "Utfärdarens adress, om AI:n loggar in med OAuth."
+  mcp_jwks:
+    name: "AI: inloggningstjänstens nycklar"
+    description: "Adressen till tjänstens JWKS."
+  mcp_subjects:
+    name: "AI: tillåtna konton"
+    description: "Kontonas id (sub) i inloggningstjänsten."
+network:
+  8787/tcp: Mobilernas adress
